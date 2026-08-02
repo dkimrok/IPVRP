@@ -6,6 +6,7 @@ Instances, generators, solvers, and verification scripts for
 > Dongjin Kim, Korea Institute for Defense Analyses
 
 This repository reproduces every computational result in the paper. The Information-Precedence Vehicle Routing Problem (IP-VRP) couples a *sensing* fleet that produces information with a *service* fleet whose departure toward each target is gated by that information under a no-wait rule.
+
 doi: 10.5281/zenodo.21754084
 
 ---
