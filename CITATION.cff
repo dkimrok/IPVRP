@@ -5,8 +5,9 @@ authors:
   - family-names: Kim
     given-names: Dongjin
     affiliation: "Korea Institute for Defense Analyses"
-version: 1.0.0
-doi: 10.5281/zenodo.21754084
+    orcid: "https://orcid.org/0009-0009-6414-3477"
+version: "1.0.0"
 date-released: 2026-08-02
 license: MIT
+doi: "https://doi.org/10.5281/zenodo.21754084"
 url: "https://github.com/USERNAME/ipvrp"
