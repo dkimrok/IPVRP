@@ -7,7 +7,7 @@ Instances, generators, solvers, and verification scripts for
 
 This repository reproduces every computational result in the paper. The Information-Precedence Vehicle Routing Problem (IP-VRP) couples a *sensing* fleet that produces information with a *service* fleet whose departure toward each target is gated by that information under a no-wait rule.
 
-doi: 10.5281/zenodo.21754084
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21754084.svg)](https://doi.org/10.5281/zenodo.21754084)
 
 ---
 
