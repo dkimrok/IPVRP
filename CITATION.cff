@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "IP-VRP-Lib: instances, generators, and solvers for the Information-Precedence Vehicle Routing Problem"
+title: "IPVRP-Lib: instances, generators, and solvers for the Information-Precedence Vehicle Routing Problem"
 authors:
   - family-names: Kim
     given-names: Dongjin
